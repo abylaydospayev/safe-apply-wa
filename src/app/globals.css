@@ -24,3 +24,33 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Form defaults: ensure high-contrast text in all inputs/selects/textareas */
+input,
+select,
+textarea {
+  color: #0f172a; /* slate-900 */
+  background-color: #ffffff;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9ca3af; /* gray-400 */
+  opacity: 1; /* avoid ultra-faint browser defaults */
+}
+
+/* Labels: always use a dark, high-contrast color */
+label {
+  color: #111827; /* gray-900 */
+}
+
+/* Slightly larger, more relaxed typography for Hindi & Vietnamese (stacked accents) */
+[data-lang="hi"] p,
+[data-lang="hi"] label,
+[data-lang="hi"] li,
+[data-lang="vi"] p,
+[data-lang="vi"] label,
+[data-lang="vi"] li {
+  font-size: 1.02rem;
+  line-height: 1.7;
+}

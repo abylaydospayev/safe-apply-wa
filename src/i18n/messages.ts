@@ -1,0 +1,51 @@
+export type Language = 'en' | 'es';
+
+export const messages: Record<Language, Record<string, string>> = {
+  en: {
+    title: 'SafeApply WA 🌲',
+    subtitle: 'Check your benefits safely. No data saved.',
+    householdSizeLabel: 'Household Size',
+    monthlyIncomeLabel: 'Monthly Income (Before Tax)',
+    zipLabel: 'ZIP Code (Optional)',
+    zipHelper: 'Used only for anonymous stats. We never store names, SSNs, or addresses.',
+    immigrationStatusLabel: 'Immigration Status',
+    childrenLabel: 'Do you have children under 18?',
+    checkButton: 'See What You Qualify For',
+    checkingButton: 'Checking...',
+    warningTitle: 'Important Notice',
+    eligibleHeading: 'You likely qualify for {count} programs!',
+    noProgramsMessage: 'Based on these estimates, you may not qualify for SNAP or Apple Health right now.',
+    immigrationSafetyTitle: 'Immigration Safety',
+    immigrationSafetyBody:
+      'Applying for SNAP (food stamps) or Apple Health (Medicaid) does NOT affect your ability to get a Green Card or become a US Citizen.',
+    immigrationSafetySource: '(Source: USCIS Public Charge Rule, 2025)',
+    shareWithFriend: 'Share with a friend',
+    languageToggleLabel: 'Language',
+    english: 'English',
+    spanish: 'Español',
+  },
+  es: {
+    title: 'SafeApply WA 🌲',
+    subtitle: 'Revisa tus beneficios con seguridad. No guardamos tus datos.',
+    householdSizeLabel: 'Tamaño del hogar',
+    monthlyIncomeLabel: 'Ingreso mensual (antes de impuestos)',
+    zipLabel: 'Código ZIP (opcional)',
+    zipHelper: 'Solo para estadísticas anónimas. Nunca guardamos nombres, SSN ni direcciones.',
+    immigrationStatusLabel: 'Estatus migratorio',
+    childrenLabel: '¿Tienes hijos menores de 18 años?',
+    checkButton: 'Ver a qué puedes calificar',
+    checkingButton: 'Revisando...',
+    warningTitle: 'Aviso importante',
+    eligibleHeading: 'Probablemente calificas para {count} programas.',
+    noProgramsMessage:
+      'Según estos cálculos, puede que no califiques para SNAP o Apple Health en este momento.',
+    immigrationSafetyTitle: 'Seguridad de inmigración',
+    immigrationSafetyBody:
+      'Solicitar SNAP (estampillas de comida) o Apple Health (Medicaid) NO afecta tu posibilidad de obtener la Residencia o la Ciudadanía estadounidense.',
+    immigrationSafetySource: '(Fuente: regla de "carga pública" de USCIS, 2025)',
+    shareWithFriend: 'Compartir con un amigo',
+    languageToggleLabel: 'Idioma',
+    english: 'English',
+    spanish: 'Español',
+  },
+};
